@@ -1,0 +1,24 @@
+{
+    "n_estimators": 200,
+    "weak_learner": "DecisionTreeClassifier(max_depth=1)",
+    "adaboost_all_clock1": {
+        "roc_auc": 0.8857981457948243,
+        "f1": 0.7412008281573499,
+        "accuracy": 0.8431618569636136,
+        "precision_at_20": 0.8875,
+        "recall_at_20": 0.5546875
+    },
+    "adaboost_surviving": {
+        "roc_auc": 0.8842204829020334,
+        "f1": 0.7238493723849372,
+        "accuracy": 0.8343789209535759,
+        "precision_at_20": 0.8875,
+        "recall_at_20": 0.5546875
+    },
+    "weight_tracking": {
+        "n_rounds_recorded": 200,
+        "initial_uniform_weight": 0.0003139717425431711,
+        "final_max_weight": 0.005704976557413668,
+        "final_ess_ratio": 0.3920767451170562
+    }
+}

@@ -1,0 +1,322 @@
+{
+    "clock": "CLOCK_1_COLS",
+    "n_original_columns": 30,
+    "n_surviving_columns": 14,
+    "n_encoded_features_before": 224,
+    "n_encoded_features_after": 47,
+    "surviving_columns": [
+        "gender",
+        "age_at_enrollment",
+        "application_mode",
+        "course",
+        "previous_qualification_grade",
+        "admission_grade",
+        "debtor",
+        "tuition_up_to_date",
+        "scholarship_holder",
+        "gdp",
+        "sem1_enrolled",
+        "sem1_evaluations",
+        "sem1_approved",
+        "sem1_grade"
+    ],
+    "surviving_encoded_features": [
+        "gender",
+        "age_at_enrollment",
+        "previous_qualification_grade",
+        "admission_grade",
+        "debtor",
+        "tuition_up_to_date",
+        "scholarship_holder",
+        "gdp",
+        "sem1_enrolled",
+        "sem1_evaluations",
+        "sem1_approved",
+        "sem1_grade",
+        "application_mode_1",
+        "application_mode_2",
+        "application_mode_5",
+        "application_mode_7",
+        "application_mode_10",
+        "application_mode_15",
+        "application_mode_16",
+        "application_mode_17",
+        "application_mode_18",
+        "application_mode_26",
+        "application_mode_27",
+        "application_mode_39",
+        "application_mode_42",
+        "application_mode_43",
+        "application_mode_44",
+        "application_mode_51",
+        "application_mode_53",
+        "application_mode_57",
+        "course_33",
+        "course_171",
+        "course_8014",
+        "course_9003",
+        "course_9070",
+        "course_9085",
+        "course_9119",
+        "course_9130",
+        "course_9147",
+        "course_9238",
+        "course_9254",
+        "course_9500",
+        "course_9556",
+        "course_9670",
+        "course_9773",
+        "course_9853",
+        "course_9991"
+    ],
+    "verdicts": {
+        "useful": [
+            "gender",
+            "age_at_enrollment",
+            "application_mode",
+            "course",
+            "previous_qualification_grade",
+            "admission_grade",
+            "debtor",
+            "tuition_up_to_date",
+            "scholarship_holder",
+            "gdp",
+            "sem1_enrolled",
+            "sem1_evaluations",
+            "sem1_approved",
+            "sem1_grade"
+        ],
+        "redundant": [
+            "marital_status",
+            "international",
+            "mother_qualification",
+            "father_qualification",
+            "mother_occupation",
+            "father_occupation",
+            "unemployment_rate",
+            "sem1_credited"
+        ],
+        "uninformative": [
+            "nationality",
+            "displaced",
+            "special_needs",
+            "application_order",
+            "daytime_attendance",
+            "previous_qualification",
+            "inflation_rate",
+            "sem1_without_evaluations"
+        ]
+    },
+    "column_details": {
+        "father_qualification": {
+            "verdict": "redundant",
+            "n_encoded": 32,
+            "mdi_importance": 0.023796,
+            "perm_importance_auc": 0.002557,
+            "reason": "Redundant (32 col(s), MDI=0.0238, perm_AUC=+0.0026): 32 sparse OHE cols inflating dimensionality, overlapping stronger priors."
+        },
+        "father_occupation": {
+            "verdict": "redundant",
+            "n_encoded": 40,
+            "mdi_importance": 0.026874,
+            "perm_importance_auc": 0.001166,
+            "reason": "Redundant (40 col(s), MDI=0.0269, perm_AUC=+0.0012): 40 sparse OHE cols (18% of space) overlapping financial/academic indicators."
+        },
+        "unemployment_rate": {
+            "verdict": "redundant",
+            "n_encoded": 1,
+            "mdi_importance": 0.022087,
+            "perm_importance_auc": 0.001003,
+            "reason": "Redundant (1 col(s), MDI=0.0221, perm_AUC=+0.0010): cohort-level macro indicator overlapping gdp."
+        },
+        "mother_occupation": {
+            "verdict": "redundant",
+            "n_encoded": 30,
+            "mdi_importance": 0.027019,
+            "perm_importance_auc": 0.000977,
+            "reason": "Redundant (30 col(s), MDI=0.0270, perm_AUC=+0.0010): strongly collinear with father_occupation (r=0.91); 30 sparse OHE cols."
+        },
+        "sem1_credited": {
+            "verdict": "redundant",
+            "n_encoded": 1,
+            "mdi_importance": 0.010088,
+            "perm_importance_auc": 0.000889,
+            "reason": "Redundant (1 col(s), MDI=0.0101, perm_AUC=+0.0009): collinear with sem1_enrolled (r=0.78) and sem1_approved (r=0.63)."
+        },
+        "mother_qualification": {
+            "verdict": "redundant",
+            "n_encoded": 27,
+            "mdi_importance": 0.02285,
+            "perm_importance_auc": 0.00067,
+            "reason": "Redundant (27 col(s), MDI=0.0228, perm_AUC=+0.0007): correlated with father_qualification (r=0.54); 27 sparse OHE cols."
+        },
+        "international": {
+            "verdict": "redundant",
+            "n_encoded": 1,
+            "mdi_importance": 0.000527,
+            "perm_importance_auc": -3.2e-05,
+            "reason": "Redundant (1 col(s), MDI=0.0005, perm_AUC=-0.0000): collinear with nationality (r=0.82) with near-zero MDI/perm."
+        },
+        "marital_status": {
+            "verdict": "redundant",
+            "n_encoded": 6,
+            "mdi_importance": 0.004848,
+            "perm_importance_auc": -0.000305,
+            "reason": "Redundant (6 col(s), MDI=0.0048, perm_AUC=-0.0003): correlated with age_at_enrollment (r=0.51); 6 sparse OHE cols."
+        },
+        "sem1_without_evaluations": {
+            "verdict": "uninformative",
+            "n_encoded": 1,
+            "mdi_importance": 0.00479,
+            "perm_importance_auc": 0.001135,
+            "reason": "Uninformative (1 col(s), MDI=0.0048, perm_AUC=+0.0011): low MDI and minimal perm AUC."
+        },
+        "displaced": {
+            "verdict": "uninformative",
+            "n_encoded": 1,
+            "mdi_importance": 0.006647,
+            "perm_importance_auc": 0.000818,
+            "reason": "Uninformative (1 col(s), MDI=0.0066, perm_AUC=+0.0008): low MDI and minimal perm AUC."
+        },
+        "inflation_rate": {
+            "verdict": "uninformative",
+            "n_encoded": 1,
+            "mdi_importance": 0.018682,
+            "perm_importance_auc": 0.000408,
+            "reason": "Uninformative (1 col(s), MDI=0.0187, perm_AUC=+0.0004): minimal/noise perm AUC with cohort-level variance."
+        },
+        "daytime_attendance": {
+            "verdict": "uninformative",
+            "n_encoded": 1,
+            "mdi_importance": 0.002085,
+            "perm_importance_auc": 0.000141,
+            "reason": "Uninformative (1 col(s), MDI=0.0021, perm_AUC=+0.0001): tiny MDI and near-zero perm AUC."
+        },
+        "special_needs": {
+            "verdict": "uninformative",
+            "n_encoded": 1,
+            "mdi_importance": 0.000258,
+            "perm_importance_auc": 3.3e-05,
+            "reason": "Uninformative (1 col(s), MDI=0.0003, perm_AUC=+0.0000): lowest MDI and near-zero perm AUC."
+        },
+        "nationality": {
+            "verdict": "uninformative",
+            "n_encoded": 17,
+            "mdi_importance": 0.000845,
+            "perm_importance_auc": -3.9e-05,
+            "reason": "Uninformative (17 col(s), MDI=0.0008, perm_AUC=-0.0000): 17 sparse OHE cols with tiny MDI and negative perm AUC."
+        },
+        "application_order": {
+            "verdict": "uninformative",
+            "n_encoded": 1,
+            "mdi_importance": 0.011314,
+            "perm_importance_auc": -0.000441,
+            "reason": "Uninformative (1 col(s), MDI=0.0113, perm_AUC=-0.0004): negative perm AUC and low MDI."
+        },
+        "previous_qualification": {
+            "verdict": "uninformative",
+            "n_encoded": 16,
+            "mdi_importance": 0.009014,
+            "perm_importance_auc": -0.000757,
+            "reason": "Uninformative (16 col(s), MDI=0.0090, perm_AUC=-0.0008): 16 sparse OHE cols with negative perm AUC; grade captured by previous_qualification_grade."
+        },
+        "sem1_approved": {
+            "verdict": "useful",
+            "n_encoded": 1,
+            "mdi_importance": 0.222804,
+            "perm_importance_auc": 0.137933,
+            "reason": "Useful (1 col(s), MDI=0.2228, perm_AUC=+0.1379): positive permutation AUC and/or core academic/financial/fairness signal."
+        },
+        "tuition_up_to_date": {
+            "verdict": "useful",
+            "n_encoded": 1,
+            "mdi_importance": 0.113416,
+            "perm_importance_auc": 0.049759,
+            "reason": "Useful (1 col(s), MDI=0.1134, perm_AUC=+0.0498): positive permutation AUC and/or core academic/financial/fairness signal."
+        },
+        "sem1_grade": {
+            "verdict": "useful",
+            "n_encoded": 1,
+            "mdi_importance": 0.124819,
+            "perm_importance_auc": 0.018597,
+            "reason": "Useful (1 col(s), MDI=0.1248, perm_AUC=+0.0186): positive permutation AUC and/or core academic/financial/fairness signal."
+        },
+        "course": {
+            "verdict": "useful",
+            "n_encoded": 17,
+            "mdi_importance": 0.04873,
+            "perm_importance_auc": 0.010872,
+            "reason": "Useful (17 col(s), MDI=0.0487, perm_AUC=+0.0109): positive permutation AUC and/or core academic/financial/fairness signal."
+        },
+        "age_at_enrollment": {
+            "verdict": "useful",
+            "n_encoded": 1,
+            "mdi_importance": 0.057291,
+            "perm_importance_auc": 0.005614,
+            "reason": "Useful (1 col(s), MDI=0.0573, perm_AUC=+0.0056): positive permutation AUC and/or core academic/financial/fairness signal."
+        },
+        "debtor": {
+            "verdict": "useful",
+            "n_encoded": 1,
+            "mdi_importance": 0.018064,
+            "perm_importance_auc": 0.005586,
+            "reason": "Useful (1 col(s), MDI=0.0181, perm_AUC=+0.0056): positive permutation AUC and/or core academic/financial/fairness signal."
+        },
+        "sem1_enrolled": {
+            "verdict": "useful",
+            "n_encoded": 1,
+            "mdi_importance": 0.028902,
+            "perm_importance_auc": 0.003572,
+            "reason": "Useful (1 col(s), MDI=0.0289, perm_AUC=+0.0036): positive permutation AUC and/or core academic/financial/fairness signal."
+        },
+        "sem1_evaluations": {
+            "verdict": "useful",
+            "n_encoded": 1,
+            "mdi_importance": 0.038777,
+            "perm_importance_auc": 0.003353,
+            "reason": "Useful (1 col(s), MDI=0.0388, perm_AUC=+0.0034): positive permutation AUC and/or core academic/financial/fairness signal."
+        },
+        "application_mode": {
+            "verdict": "useful",
+            "n_encoded": 18,
+            "mdi_importance": 0.028659,
+            "perm_importance_auc": 0.001988,
+            "reason": "Useful (18 col(s), MDI=0.0287, perm_AUC=+0.0020): positive permutation AUC and/or core academic/financial/fairness signal."
+        },
+        "admission_grade": {
+            "verdict": "useful",
+            "n_encoded": 1,
+            "mdi_importance": 0.041561,
+            "perm_importance_auc": 0.001713,
+            "reason": "Useful (1 col(s), MDI=0.0416, perm_AUC=+0.0017): positive permutation AUC and/or core academic/financial/fairness signal."
+        },
+        "previous_qualification_grade": {
+            "verdict": "useful",
+            "n_encoded": 1,
+            "mdi_importance": 0.034537,
+            "perm_importance_auc": 0.001528,
+            "reason": "Useful (1 col(s), MDI=0.0345, perm_AUC=+0.0015): positive permutation AUC and/or core academic/financial/fairness signal."
+        },
+        "gdp": {
+            "verdict": "useful",
+            "n_encoded": 1,
+            "mdi_importance": 0.023366,
+            "perm_importance_auc": 0.00137,
+            "reason": "Useful (1 col(s), MDI=0.0234, perm_AUC=+0.0014): positive permutation AUC and/or core academic/financial/fairness signal."
+        },
+        "gender": {
+            "verdict": "useful",
+            "n_encoded": 1,
+            "mdi_importance": 0.013127,
+            "perm_importance_auc": 0.001218,
+            "reason": "Useful (1 col(s), MDI=0.0131, perm_AUC=+0.0012): positive permutation AUC and/or core academic/financial/fairness signal."
+        },
+        "scholarship_holder": {
+            "verdict": "useful",
+            "n_encoded": 1,
+            "mdi_importance": 0.014223,
+            "perm_importance_auc": 0.000592,
+            "reason": "Useful (1 col(s), MDI=0.0142, perm_AUC=+0.0006): positive permutation AUC and/or core academic/financial/fairness signal."
+        }
+    }
+}

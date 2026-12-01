@@ -1,0 +1,30 @@
+{
+    "decision_tree_depth3": {
+        "roc_auc": 0.8605880314232901,
+        "f1": 0.7346153846153847,
+        "accuracy": 0.8268506900878294,
+        "precision_at_20": 0.83125,
+        "recall_at_20": 0.51953125,
+        "k_flagged": 160
+    },
+    "random_forest_all_clock1": {
+        "oob_accuracy": 0.8546310832025118,
+        "oob_roc_auc": 0.8948615244383797,
+        "roc_auc": 0.8975096753696858,
+        "f1": 0.7515657620041754,
+        "accuracy": 0.8506900878293601,
+        "precision_at_20": 0.9,
+        "recall_at_20": 0.5625,
+        "k_flagged": 160
+    },
+    "random_forest_surviving": {
+        "oob_accuracy": 0.8593406593406593,
+        "oob_roc_auc": 0.8944062239174293,
+        "roc_auc": 0.8945240295748614,
+        "f1": 0.7410526315789474,
+        "accuracy": 0.8456712672521958,
+        "precision_at_20": 0.9,
+        "recall_at_20": 0.5625,
+        "k_flagged": 160
+    }
+}
