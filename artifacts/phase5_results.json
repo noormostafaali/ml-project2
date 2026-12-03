@@ -1,0 +1,57 @@
+{
+    "perceptron_pocket": {
+        "lr": 1e-05,
+        "max_epochs": 50,
+        "pocket_epoch": 44,
+        "val_accuracy": 0.8557089084065245,
+        "val_f1": 0.7438752783964365,
+        "val_roc_auc": 0.8940835836414048,
+        "val_p20": 0.90625,
+        "min_train_errors": 661,
+        "max_train_errors": 796
+    },
+    "mlp_surviving": {
+        "hidden_layer_sizes": [
+            128,
+            64
+        ],
+        "alpha": 3.0,
+        "stopping_epoch": 69,
+        "accuracy": 0.8531994981179423,
+        "f1": 0.7587628865979381,
+        "roc_auc": 0.8912387361367837,
+        "precision_at_20": 0.89375,
+        "recall_at_20": 0.55859375,
+        "k_flagged": 160
+    },
+    "final_model": {
+        "name": "RandomForestClassifier",
+        "params": {
+            "n_estimators": 300,
+            "max_features": 0.3,
+            "min_samples_leaf": 2,
+            "threshold": 0.45
+        },
+        "clock1_val": {
+            "accuracy": 0.8519447929736512,
+            "f1": 0.7620967741935484,
+            "roc_auc": 0.8975096753696858,
+            "precision_at_20": 0.9,
+            "recall_at_20": 0.5625,
+            "k_flagged": 160
+        },
+        "refit_train_all_oob_acc": 0.8561024610748368,
+        "refit_train_all_oob_auc": 0.8974881527691845,
+        "loco_mean_auc": 0.8885623614042986,
+        "loco_mean_p20": 0.8797924847056666
+    },
+    "submission_stats": {
+        "n_rows": 442,
+        "predicted_dropouts": 128,
+        "predicted_dropout_rate": 0.2895927601809955,
+        "risk_min": 0.001333,
+        "risk_mean": 0.33258309276018105,
+        "risk_max": 0.996111,
+        "train_only_vs_refit_risk_corr": 0.991597745289333
+    }
+}
